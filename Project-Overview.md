@@ -11,7 +11,8 @@ Recently there has been a rise in usage and public knowledge of metrics that hel
 
 Two metrics that I would like to explore with this are AQI (Air Quality Index) and Heat Index. AQI determines the air quality given hazardous particles in the air over periods of time and maps that to an easier to understand index and color. This may help in determining how risky smoke from a fire may be, or the level of pollution in a city for example. Heat Index helps identify risks associated with being outdoors during extreme temperatures. This can help prevent heat disorders and help adjust working conditions or planned exercise to periods of the day that have less potential to harm a person.
 
-TBD: Include at least one block diagram showing all hardware components and interactions.
+![High Level Diagram](https://github.com/cu-ecen-aeld/final-project-MaGeiber/assets/26193554/b6aab0e0-6d60-4593-b21e-06355dedff62)
+
 # Target Build System
 I plan to use Buildroot for this project.
 
@@ -50,5 +51,4 @@ Buildroot repository and Application code will be hosted at https://github.com/c
 * Matt Geib (Me)
 
 # Schedule Page
-
-TBD: Include link to shared schedule wiki page below.
+[Schedule](https://github.com/users/MaGeiber/projects/1/views/1)
