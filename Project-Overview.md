@@ -23,7 +23,8 @@ The project will include parts I have sourced myself, as outlined below:
 * Raspberry Pi 3
 * PMSA003I Air Quality Board [Link](https://www.adafruit.com/product/4632)
 * SHT41 Temperature and Humidity Board [Link](https://www.adafruit.com/product/5776)
-* LEDs and/or a Display that interfaces to the Pi to show collected information.
+* Waveshare 4.3" DSI interface touch display [Link](https://www.waveshare.com/4.3inch-dsi-lcd.htm)
+* DFROBOT 18650 battery holder [Link](https://www.dfrobot.com/product-2578.html)
 
 # Open Source Projects Used
 I don't intend on using any open source projects besides Buildroot for the device.
@@ -39,10 +40,9 @@ I may explore using C++ for the applications on the device for compartmentalizin
 
 ## Not discussed in class
 The communication protocol for gathering the data from the chosen sensors is I2C. As such, kernel drivers to support this will be added to the project.
-If LEDs are interfaced to the device, GPIO control will be added.
 
 # Shared Material
-To add support for the sensors being used, I intend to use some of the [I2C Kernel documentation](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Custom-I2C-Kernel-Driver-Overview). I may also refer to the [GPIO documentation](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-PWM-and-GPIO-Support-Using-Memory-Map) if I decide my interface will communicate via LEDs.
+To add support for the sensors being used, I intend to use some of the [I2C Kernel documentation](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Custom-I2C-Kernel-Driver-Overview).
 
 # Source Code Organization
 Buildroot repository and Application code will be hosted at https://github.com/cu-ecen-aeld/final-project-MaGeiber
