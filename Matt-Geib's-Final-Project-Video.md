@@ -1,9 +1,9 @@
 # Overview
 This page provides an overview of my AESD Final Project, a device I have called ALPAQA (Automatic Low-cost Personal Air Quality Assistant).
-TODO: Image
 
 # Video Outline
-See: TODO Link
+See: [Overview and Demo](https://drive.google.com/file/d/1cikm2P_e8ipKkPetNeHMhqsl9Z0ZB69K/view?usp=sharing)
+
 The video demonstrates:
 * Overview of the device and connected components
 * Boot sequence of Linux on the device
